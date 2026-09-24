@@ -24,7 +24,7 @@ Here are some ideas to get you started:
 
 - 💻 &nbsp; C++ | C# 
 - 🌐 &nbsp; HTML 
-- 🔧 &nbsp; Git | HitHub | VS Code
+- 🔧 &nbsp; Git | GitHub | VS Code
 
 <h3>🚀 Featured Projects</h3>
 
